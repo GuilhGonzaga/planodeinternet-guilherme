@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Planos de Internet</title>
+    <link rel="stylesheet" href="PlanosdeInternet.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Simulador de Internet</h1>
+        <p>Simule sua contratação e descubra o valor mensal!</p>
+
+        <form id="formulario">
+
+            <label for="nome">Nome do cliente:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+
+            <label for="plano">Plano de internet:</label>
+            <select id="plano">
+                <option value="">Selecione um plano</option>
+                <option value="79.90">200 Mega - R$ 79,90</option>
+                <option value="99.90">400 Mega - R$ 99,90</option>
+                <option value="129.90">600 Mega - R$ 129,90</option>
+                <option value="159.90">1 Giga - R$ 159,90</option>
+            </select>
+
+            <label for="adicional">Serviço adicional:</label>
+            <select id="adicional">
+                <option value="">Selecione um serviço</option>
+                <option value="0">Nenhum - R$ 0,00</option>
+                <option value="29.90">Streaming - R$ 29,90</option>
+                <option value="19.90">Telefonia fixa - R$ 19,90</option>
+                <option value="39.90">Streaming + Telefonia - R$ 39,90</option>
+            </select>
+
+            <div class="botoes">
+                <button type="submit">Simular contratação</button>
+                <button type="reset" id="limpar">Limpar</button>
+            </div>
+
+        </form>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="PlanosdeInternet.js"></script>
+</body>
+</html>
